@@ -1,0 +1,81 @@
+body {
+    padding-top: 10px;
+    text-align: justify;
+    background-color: rgb(71, 98, 134);
+}
+#wrapper {
+    width: 80%;
+    margin: 0 auto;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+header{
+    margin: 0% auto;
+    background-color: rgb(104, 128, 178);
+    border-radius: 10px;
+    text-align: center;
+    width: 70%;
+}
+
+header h1 {
+    padding-top: 10px;
+}
+
+header p {
+    padding-bottom: 10px;
+}
+
+nav {
+    float: right;
+    width: 30%;
+    padding: 15px;
+    background-color: rgb(210, 222, 247);
+    border-radius: 10px;
+}
+
+#morning {
+    width: 62%;
+    margin-right: 25px; margin-bottom: 25px;
+    padding: 15px;
+    background-color: rgb(144, 169, 223);
+    border-radius: 10px;
+}
+
+#morning h2{
+    text-align: center;
+}
+
+#midday {
+    padding: 15px;
+    background-color: rgb(144, 169, 223);
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#highlight {
+    clear: right;
+    margin: 0 auto;
+    padding: 15px;
+    background-color: rgb(210, 222, 247);
+    border-radius: 10px;
+    width: 45%;
+}
+
+article {
+    clear: left;
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+}
+
+footer {
+    width: 70%;
+    margin: 0 auto;
+    padding: 3px;
+    text-align: center;
+    border-radius: 5px;
+    background-color: rgb(104, 128, 178);
+}
